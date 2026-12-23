@@ -4,11 +4,11 @@ Zero-dependency authentication and multi-tenant RBAC library for Node.js and Typ
 
 ## Features
 
-- **Password hashing** (`hashPassword`, `verifyPassword`) â€” Node `crypto.scrypt` with random per-password salts and constant-time verification.
-- **One-time access codes & token hashing** (`generateAccessCode`, `generateToken`, `hashToken`, `verifyTokenHash`) â€” unbiased printable codes without ambiguous characters (`0/O/1/I/L`) and SHA-256 token hashing.
-- **Web sessions** (`createSessionManager`) â€” opaque random tokens stored SHA-256 hashed through your database adapter, with `HttpOnly; Secure; SameSite=Lax` cookie helpers.
-- **Desktop & API tokens** (`signAccessToken`, `verifyAccessToken`, `createTokenManager`) â€” strict `HS256` JWTs paired with rotating hashed refresh tokens and automatic token-family revocation on replay.
-- **Multi-tenant RBAC guard** (`assertAccess`, `AuthError`) â€” fail-closed role and tenant isolation checks.
+- **Password hashing** (`hashPassword`, `verifyPassword`) - Node `crypto.scrypt` with random per-password salts and constant-time verification.
+- **One-time access codes & token hashing** (`generateAccessCode`, `generateToken`, `hashToken`, `verifyTokenHash`) - unbiased printable codes without ambiguous characters (`0/O/1/I/L`) and SHA-256 token hashing.
+- **Web sessions** (`createSessionManager`) - opaque random tokens stored SHA-256 hashed through your database adapter, with `HttpOnly; Secure; SameSite=Lax` cookie helpers.
+- **Desktop & API tokens** (`signAccessToken`, `verifyAccessToken`, `createTokenManager`) - strict `HS256` JWTs paired with rotating hashed refresh tokens and automatic token-family revocation on replay.
+- **Multi-tenant RBAC guard** (`assertAccess`, `AuthError`) - fail-closed role and tenant isolation checks.
 
 ## Install
 
@@ -76,4 +76,4 @@ npm publish
 
 ## License
 
-MIT Â© Narinci
+MIT (c) Narinci
