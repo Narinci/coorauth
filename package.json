@@ -1,0 +1,38 @@
+{
+  "name": "coorauth",
+  "version": "0.1.0",
+  "description": "Zero-dependency authentication and multi-tenant RBAC library for Node.js and TypeScript",
+  "license": "MIT",
+  "author": "hummxt <hummetdc@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Narinci/coorauth.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm typecheck && pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}
